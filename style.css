@@ -1,0 +1,178 @@
+
+a:hover{
+    text-decoration: none;
+}
+#header{
+    color:black;
+    background: #fff;
+   margin-bottom: -10%;
+}
+
+#logo{
+    font-size: 2rem;
+    margin-top: 5px;
+}
+
+
+#meanu{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu li{
+    display: inline-block;
+
+}
+
+#menu li a{
+    color:black;
+   padding: 15px 10px;
+    display: inline-block;
+
+}
+
+#menu li a:hover{
+    background: #c0392b ;
+}
+
+#banner {
+    background: url(b.jpg) no-repeat center center;
+    background-size: cover;
+    width: 100%;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-title {
+    font-size: 1.0rem;
+    color: #fff;
+    text-align: center;
+}
+
+
+
+#footer{
+    background: black;
+    color: #fff;
+    text-align: center!important ;
+   
+    }
+    .btn-group-lg>.btn, .btn-lg {
+        padding-top: rem;
+        padding: 1.5rem 8rem !important;
+        font-size: 1.25rem;
+        line-height: 1.5;
+        border-radius: 45px!important ;
+     }
+      hr{
+        width: 4% ;
+        border-top: 4px solid black
+        
+    }
+    
+    .section{
+        background: rgb(236, 90, 33);
+        padding: 0%;
+    }
+    
+    .fa-regular {
+       font-size:50px; 
+    }
+    .fa-solid{
+        font-size:50px; 
+    }
+    .fa-mobile{
+        font-size:70px; 
+    }
+    
+    .box{
+        padding-top:5% ;
+        padding-bottom: 5%;
+    }
+    .box2{
+        margin-top: -12%;
+        padding-top: 5%;
+    }
+    .box3{
+       
+        text-align: center;
+        padding-top: 5%;
+        padding-bottom:5% ;
+    }
+   .text-center{
+    
+    padding-bottom: 10%;
+    font-family: var(--bs-body-font-family); 
+   }
+   .style{
+    width: 100%;
+    padding: 5%;
+    background: #f4623a;
+    opacity: 0.65;
+  border-radius: 23px;
+    border: none;
+    color: #fff;
+    font-weight: 500;
+}
+.col-12.py-5{
+    text-align: center;
+    
+}
+   
+.btn-light {
+    color: #212529;
+    background-color: #f8f9fa;
+    border-color: #f8f9fa;
+    border-radius: 27px;
+    width:32%;
+    padding:3% ;
+}
+
+.cotent-container{
+    text-align: center;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    background-color: #f4623a;
+}
+
+.content-heading {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+hr{
+    border-color:#fff;
+}
+.blue{
+    border-color: black;
+    margin-top: -10%;
+}
+
+.content-para{
+    color: #fff;
+    margin-bottom: 4rem;
+
+}
+
+.content-btn{
+    color: black;
+    background-color: #fff;
+    padding: 30px 100px;
+    font-weight: 500;
+    border-radius: 40px;
+    
+}
+    
+
+
+
+
+
+
+    
+
+
+
